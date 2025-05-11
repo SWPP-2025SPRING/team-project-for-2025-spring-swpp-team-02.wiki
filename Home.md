@@ -13,8 +13,11 @@
 |숲 에셋을 이용한 테스트 맵 제작|2025-05-04||2025-05-04|4|No|Yes|[53f6727](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/6/commits/53f67279ca1e9389c9e1bf91b457fd698254802c)|[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08R608E6RX/img_7013.jpg)|이준용, 임정빈|
 |카메라 동선 지정|2025-05-04||2025-05-04|3|Yes|Yes|[53f6727](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/6/commits/53f67279ca1e9389c9e1bf91b457fd698254802c)|[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08R608E6RX/img_7013.jpg)|이준용, 임정빈|
 |맵 콜라이더 설정|2025-05-04||2025-05-04|2|Yes|Yes|[53f6727](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/6/commits/53f67279ca1e9389c9e1bf91b457fd698254802c)|[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08R608E6RX/img_7013.jpg)|이준용, 임정빈|
-|2번맵 구조 제작|2025-05-11||||Yes|Yes|||이준용, 임정빈|
-|장애물 배치 및 이동 장애물 인지범위 설정|2025-05-11||||Yes|Yes|||이준용, 임정빈|
+|2번 맵 제작에 사용할 에셋 import|2025-05-11||2025-05-10|0.5|Yes|No||[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08S52Z1HCZ/img_7016.jpg)|이준용, 임정빈|
+|2번 맵 제작|2025-05-11||2025-05-10|6|Yes|No||[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08S52Z1HCZ/img_7016.jpg)|이준용, 임정빈|
+|2번 맵 카메라 동선 지정|2025-05-11||2025-05-10|2|Yes|No||[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08S52Z1HCZ/img_7016.jpg)|이준용, 임정빈|
+|2번 맵 콜라이더 설정|2025-05-11||2025-05-10|1|Yes|No||[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08S52Z1HCZ/img_7016.jpg)|이준용, 임정빈|
+|2번 맵 장애물 배치 및 이동 장애물 인지범위 설정|2025-05-11||2025-05-10|3|Yes|Yes||[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08S52Z1HCZ/img_7016.jpg)|이준용, 임정빈|
 |1번맵에 필요한 모든 리소스 목록 정리|2025-05-11||||No|Yes|||이준용, 임정빈|
 |원숭이 장애물 구현|2025-05-11||2025-05-10|6|No|Yes|[84631f5](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/13/commits/84631f5252976fdef9cf485adbb633ab2a28657a)||김태림|
 |이동 장애물 구현|2025-05-11||2025-05-10|4|No|Yes|[98e8a7c](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/10/commits/98e8a7c92d9214b1bd387fa6a3d28c64861b3626)||김태림|
