@@ -29,25 +29,35 @@
 [스프린트 1 그래프.xlsx](https://github.com/user-attachments/files/20159774/1.xlsx)
 
 # Sprint 2
-|작업|예상 마감 시간|예상 작업 시간|실제 마감 시간|실제 작업 시간|크리티컬 패스 여부|계획된 작업 여부|깃 커밋 ID|PP 사진|작업자|작업 현황| 
-|---|---|---|---|---|---|---|---|---|---|---|
-|2번 맵 용량 문제 해결 및 프리펩 정리|||2025-05-12|2|Yes|No|[86e6790](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/commit/86e6790c3476ae6ece6ba742a9a718c4391d5693)|[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08RVBME14M/kakaotalk_20250512_195937344.jpg)|김태림|완료|
-|플레이어 조작감 수정 및 2번 맵 카메라 수정|||2025-05-12|3|No|No|[66e5fd4](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/17/commits/66e5fd4dc16cf330b2df90e5cbd0d4d328af40dc)|[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08S140M1R8/20250512_224739.jpg)|안지후|완료|
-|후방 파티클 이펙트|2025-05-19|3|||No|Yes|||안지후||
-|아이템 수집 및 사용 효과, 이펙트|2025-05-19|4|||No|Yes|||안지후||
-|장애물과 투명벽 충돌 시 이펙트|2025-05-19|3|||No|Yes|||안지후||
-|원숭이 충돌 시 이펙트|2025-05-19|3|||No|Yes|||안지후||
-|완주 시 이펙트|2025-05-19|3|||No|Yes|||안지후||
-|2번 맵 수정 작업|2025-05-17|3|2025-05-17|6.5|Yes|Yes|[27a6e02](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/commit/27a6e0280d1b70ef602da85373a2be8eb5206d92)||이준용|완료|
-|1번 맵(동굴) 제작|2025-05-19|6|||No|Yes|||이준용, 임정빈||
-|2번 맵에 장애물 배치|2025-05-19|3|||No|Yes|||김태림||
-|장애물 이동, 충돌 애니메이션 및 이펙트 적용|2025-05-19|4|||Yes|Yes|||김태림||
-|임시 메인화면|2025-05-25|1|||No|Yes|||김태림||
-|조작법, 아이템/장애물 설명, 경주 시작 UI|2025-05-25|2|||No|Yes|||김태림||
-|아이템 획득, 기록 측정, 가속 정도 UI|2025-05-25|1|||No|Yes|||안지후||
-|기록, 로컬 랭킹(저장 기능)|2025-05-25|1|||No|Yes|||안지후||
-|1, 2, 3번 맵 만화 전부 그리기|||||No|Yes|||이나경||
-|1번 맵에 만화 적용|2025-05-25|2|||No|Yes|||김태림||
-|짱구 애니메이션|2025-05-19|5|||No|Yes|||이나경||
-|원숭이 모델링 및 애니메이션|2025-05-25|6|||No|Yes|||이나경||
-|UI 메시지 창 및 필요 이미지 그리기|2025-05-25|4|||No|Yes|||이나경||
+|Task ID|작업|예상 시작 시간|예상 마감 시간|예상 작업 시간|실제 시작 시간|실제 마감 시간|실제 작업 시간|크리티컬 패스 여부|계획된 작업 여부|깃 커밋 ID|PP 사진|작업자|작업 현황| 
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|MH1|2번 맵 용량 문제 해결 및 프리펩 정리||||2025-05-12|2025-05-12|2|Yes|No|[86e6790](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/commit/86e6790c3476ae6ece6ba742a9a718c4391d5693)|[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08RVBME14M/kakaotalk_20250512_195937344.jpg)|김태림|완료|
+|ML1|플레이어 조작감 수정 및 2번 맵 카메라 수정||||2025-05-12|2025-05-12|3|Yes|No|[66e5fd4](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/17/commits/66e5fd4dc16cf330b2df90e5cbd0d4d328af40dc)|[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08S140M1R8/20250512_224739.jpg)|안지후|완료|
+|AL1|캐릭터 이펙트들 제작|2025-05-12|2025-05-19|9|2025-05-14|2025-05-19|8|No|Yes|[ff31bdf](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/20/commits/ff31bdfe7b870c5c12b93fb6c913bbf78c385574)||안지후|완료|
+|PL1|캐릭터 이펙트들 적용|2025-05-12|2025-05-19|2|2025-05-14|2025-05-19|1|No|Yes|[ff31bdf](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/20/commits/ff31bdfe7b870c5c12b93fb6c913bbf78c385574)|[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08SXU7S8BF/image.png)|안지후|완료|
+|PH1|아이템 수집 및 사용 제작|2025-05-12|2025-05-19|2|2025-05-14|2025-05-19|0.5|No|Yes|[ff31bdf](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/20/commits/ff31bdfe7b870c5c12b93fb6c913bbf78c385574)||안지후|완료|
+|AL2|완주 시 이펙트 제작|2025-05-23|2025-05-24|2||||No|Yes|||안지후||
+|PL2|완주 시 이펙트 적용|2025-05-23|2025-05-24|1||||No|Yes|||안지후||
+|MH2|2번 맵 수정 작업|2025-05-12|2025-05-17|3|2025-05-12|2025-05-17|6.5|Yes|Yes|[27a6e02](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/commit/27a6e0280d1b70ef602da85373a2be8eb5206d92)||이준용|완료|
+|MH3|1번 맵(동굴) 제작|2025-05-19|2025-05-24|6||||No|Yes|||이준용, 임정빈||
+|MH4|2번 맵에 장애물 배치|2025-05-19|2025-05-19|3|2025-05-19|2025-05-19|3|Yes|Yes|[72f36fa](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/19/commits/72f36fa056ed11b032050baf2be873741d7f6d76)||김태림|완료|
+|AH1|임시 메인화면|2025-05-19|2025-05-25|1|2025-05-19|2025-05-19|1|No|Yes|[7fa57a1](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/19/commits/7fa57a143c8544b8de7cc3e42ff9c575e4a94fd1)|[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08TP9W50DN/image.png)|김태림|완료|
+|AL3|조작법, 아이템/장애물 설명, 경주 시작 UI|2025-05-19|2025-05-25|2||||No|Yes|||김태림|취소|
+|PH2|아이템 획득, 기록 측정, 가속 정도 UI||2025-05-24|1||||No|Yes|||안지후||
+|PH3|기록, 로컬 랭킹(저장 기능)||2025-05-24|1||||No|Yes|||안지후||
+|AL4|1, 2, 3번 맵 만화 전부 그리기|||||||No|Yes|||이나경|연기|
+|PL3|1번 맵에 만화 적용||2025-05-24|2||||No|Yes|||김태림|연기|
+|AH5|짱구 모델링 버그 수정||||2025-05-19|2025-05-19|1|No|No||[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08SRBT6QJF/image.png)|이나경||
+|AH2|짱구 애니메이션||2025-05-23|5||||No|Yes|||이나경||
+|AH3|원숭이 모델링 및 애니메이션||2025-05-24|6||||No|Yes|||이나경||
+|AH4|UI 메시지 창 및 필요 이미지 그리기||2025-05-24|4||||No|Yes|||김태림||
+|GH1|Git 위키 관리|2025-05-12|2025-05-25|8|2025-05-12|||No|Yes|||안지후||
+|GH2|Git PR 관리|2025-05-12|2025-05-25|6|2025-05-12|||Yes|Yes|||안지후, 김태림||
+
+Task ID
+- M - Map
+- A - Art
+- P - Programming
+- G - Git 관리
+- H - 높은 우선순위
+- L - 낮은 우선순위
