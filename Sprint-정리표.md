@@ -36,22 +36,22 @@
 |AL1|캐릭터 이펙트들 제작|2025-05-12|2025-05-19|9|2025-05-14|2025-05-19|8|No|Yes|[ff31bdf](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/20/commits/ff31bdfe7b870c5c12b93fb6c913bbf78c385574)||안지후|완료|
 |PL1|캐릭터 이펙트들 적용|2025-05-12|2025-05-19|2|2025-05-14|2025-05-19|1|No|Yes|[ff31bdf](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/20/commits/ff31bdfe7b870c5c12b93fb6c913bbf78c385574)|[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08SXU7S8BF/image.png)|안지후|완료|
 |PH1|아이템 수집 및 사용 제작|2025-05-12|2025-05-19|2|2025-05-14|2025-05-19|0.5|No|Yes|[ff31bdf](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/20/commits/ff31bdfe7b870c5c12b93fb6c913bbf78c385574)||안지후|완료|
-|AL2|완주 시 이펙트 제작|2025-05-23|2025-05-24|2||||No|Yes|||안지후||
-|PL2|완주 시 이펙트 적용|2025-05-23|2025-05-24|1||||No|Yes|||안지후||
+|AL2|완주 시 이펙트 제작|2025-05-23|2025-05-24|2|2025-05-24|2025-05-24|1|No|Yes|[c0461c1](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/24/commits/c0461c19e28e75a8e57cee4035a5e6c3c4b763d2)||안지후|완료|
+|PL2|완주 시 이펙트 적용|2025-05-23|2025-05-24|1|2025-05-24|2025-05-24|0.5|No|Yes|[c0461c1](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/24/commits/c0461c19e28e75a8e57cee4035a5e6c3c4b763d2)||안지후|완료|
 |MH2|2번 맵 수정 작업|2025-05-12|2025-05-17|3|2025-05-12|2025-05-17|6.5|Yes|Yes|[27a6e02](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/commit/27a6e0280d1b70ef602da85373a2be8eb5206d92)||이준용|완료|
-|MH3|1번 맵(동굴) 제작|2025-05-19|2025-05-24|6||||No|Yes|||이준용, 임정빈||
+|MH3|1번 맵(동굴) 제작|2025-05-19|2025-05-24|6|2025-05-19|2025-05-22|9|No|Yes|[44e5691](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/commit/44e56916f67a54d1a10eddf75b50c3b7bdd94380)||이준용, 임정빈|완료|
 |MH4|2번 맵에 장애물 배치|2025-05-19|2025-05-19|3|2025-05-19|2025-05-19|3|Yes|Yes|[72f36fa](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/19/commits/72f36fa056ed11b032050baf2be873741d7f6d76)||김태림|완료|
 |AH1|임시 메인화면|2025-05-19|2025-05-25|1|2025-05-19|2025-05-19|1|No|Yes|[7fa57a1](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/19/commits/7fa57a143c8544b8de7cc3e42ff9c575e4a94fd1)|[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08TP9W50DN/image.png)|김태림|완료|
 |AL3|조작법, 아이템/장애물 설명, 경주 시작 UI|2025-05-19|2025-05-25|2||||No|Yes|||김태림|취소|
-|PH2|아이템 획득, 기록 측정, 가속 정도 UI||2025-05-24|1||||No|Yes|||안지후||
-|PH3|기록, 로컬 랭킹(저장 기능)||2025-05-24|1||||No|Yes|||안지후||
+|PH2|아이템 획득, 기록 측정 UI|2025-05-24|2025-05-24|1|2025-05-24|2025-05-24|1|No|Yes|[c0461c1](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/24/commits/c0461c19e28e75a8e57cee4035a5e6c3c4b763d2)||안지후|완료|
+|PH3|기록, 로컬 랭킹(저장 기능)|2025-05-24|2025-05-24|1|2025-05-24|2025-05-24|1|No|Yes|[c0461c1](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/24/commits/c0461c19e28e75a8e57cee4035a5e6c3c4b763d2)||안지후|완료|
 |AL4|1, 2번 맵 만화 전부 그리기|||6||||Yes|Yes|||이나경|연기|
-|PL3|1번 맵에 만화 적용||2025-05-24|2||||Yes|Yes|||김태림|연기|
-|AH5|짱구 모델링 버그 수정|2025-05-19|2025-05-19|1|2025-05-19|2025-05-19|1|No|No||[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08SRBT6QJF/image.png)|이나경||
-|AH2|짱구 애니메이션||2025-05-23|5||||No|Yes|||이나경||
-|AH3|원숭이 모델링 및 애니메이션||2025-05-24|6||||No|Yes|||이나경||
-|AH4|UI 메시지 창 및 필요 이미지 그리기||2025-05-24|4||||No|Yes|||김태림||
-|GH1|Git 위키 관리|2025-05-12|2025-05-25|8|2025-05-12|||No|Yes|||안지후||
+|PL3|1번 맵에 만화 적용|||2||||Yes|Yes|||김태림|연기|
+|AH5|짱구 모델링 버그 수정|2025-05-19|2025-05-19|1|2025-05-19|2025-05-19|1|No|No||[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08SRBT6QJF/image.png)|이나경|완료|
+|AH2|짱구 애니메이션|2025-05-19|2025-05-23|5|2025-05-19|2025-05-24||No|Yes|[f36cf9f](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/22/commits/f36cf9f9ef02362aff01694204234325a4b28166)||이나경|PR 진행|
+|AH3|원숭이 모델링 및 애니메이션|2025-05-23|2025-05-24|6||||No|Yes|||이나경||
+|AH4|UI 메시지 창 및 필요 이미지 그리기|2025-05-19|2025-05-24|4|2025-05-19|||No|Yes|||김태림|일부연기|
+|GH1|Git 위키 관리|2025-05-12|2025-05-25|8|2025-05-12|2025-05-25|6|No|Yes|||안지후|완료|
 |GH2|Git PR 관리(critical)|2025-05-12|2025-05-25|1.7|2025-05-12|2025-05-19|1.5|Yes|Yes|||안지후|완료(일부연기)|
 |GH2|Git PR 관리|2025-05-12|2025-05-25|3.1|2025-05-12|||No|Yes|||안지후, 김태림|(일부취소)|
 
