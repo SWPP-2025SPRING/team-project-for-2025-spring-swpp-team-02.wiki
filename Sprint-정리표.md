@@ -1,5 +1,5 @@
 # Sprint 1
-|작업|예상 마감 시간|예상 작업 시간|실제 마감 시간|실제 작업 시간|크리티컬 패스 여부|계획된 작업 여부|깃 커밋 ID|PP 사진|작업자|작업 현황| 
+|작업|예상 마감 시간|예상 작업 시간|실제 마감 시간|실제 작업 시간|크리티컬 패스 여부|계획된 작업 여부|깃 커밋 ID|PP 사진|  작업자  |작업 현황| 
 |---|---|---|---|---|---|---|---|---|---|---|
 |전후좌우 이동|2025-04-27||2025-04-23|1|Yes|Yes|[b6a033f](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/5/commits/b6a033fe4314ca64b02fc541d5a6819b66a619b9)||안지후|완료|
 |A, D 연타시 가속|2025-05-05||2025-05-04|2|No|Yes|[51aa159](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/5/commits/51aa1590c71f7052ed58b52df7a83f5be6199854)||안지후|완료|
