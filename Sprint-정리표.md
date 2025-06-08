@@ -80,7 +80,7 @@ Task ID
 |MH3|동굴 맵 장애물 배치|2025-05-31|2025-05-31|3|2025-05-30|2025-05-31|5|No|Yes|[07b84d4](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/30/commits/07b84d4a9ad1f3a2792175bd183816b6b127f974)| |김태림|완료|
 |ML1|박스 콜라이더 수정|2025-05-27|2025-06-01|2|2025-05-27|2025-06-01|1|No|Yes|[d607562](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/31/commits/d6075620cc00bae8e9a65742cb7476952c9f2ca8) [fd25f5d](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/26/commits/fd25f5de5c08ea0f350682401e3d43e521e868c7)| |이준용|완료|
 |AH1|스테이지 선택 및 랭킹 화면, 경주 준비 화면 제작|2025-05-26|2025-05-26|1|2025-05-26|2025-05-26|3|No|Yes|[7b5a00c](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/25/commits/7b5a00c5f884c7d6ca9be6cc048b28da417f29ed)| |김태림|완료|
-|AH2|로딩 화면 제작|2025-05-|2025-05-|1|2025-06-04|2025-06-04|1|No|Yes|[dae9233](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/32/commits/dae9233eceb822ec6a8d7c741ed7d8e1ea524338)| |김태림|완료|
+|AH2|로딩 화면 제작|2025-05-26|2025-05-26|1|2025-06-04|2025-06-04|1|No|Yes|[dae9233](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/32/commits/dae9233eceb822ec6a8d7c741ed7d8e1ea524338)| |김태림|완료|
 |PH1|스테이지 선택 화면 코드|2025-05-31|2025-06-02|1|2025-06-02|2025-06-04|0.5|No|Yes|[cf17bf1](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/34/commits/cf17bf1da209a6a957909b58d8d6bb075704a5a5)| |안지후|완료|
 |PH2|랭킹 화면 코드|2025-05-31|2025-06-02|1|2025-06-02|2025-06-04|1|No|Yes|[cf17bf1](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/34/commits/cf17bf1da209a6a957909b58d8d6bb075704a5a5)| |안지후|완료|
 |PH3|로딩 화면 코드|2025-05-31|2025-06-02|1|2025-06-02|2025-06-04|1|No|Yes|[cf17bf1](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/34/commits/cf17bf1da209a6a957909b58d8d6bb075704a5a5)| |안지후|완료|
@@ -88,7 +88,7 @@ Task ID
 |AH4|경주 중 음악 구현|2025-05-26|2025-05-28|2|2025-06-07|2025-06-07|2|No|Yes| | |임정빈| |
 |AL1|효과음 구현|2025-05-26|2025-05-28|1|2025-06-07|2025-06-07|1|No|Yes| | |임정빈| |
 |AL2|짱구 보이스 제작|2025-05-26|2025-05-28|1|2025-05-26|2025-05-28|2|No|Yes| | |임정빈| |
-|PL1|랭킹 DB 서버 구축|2025-05-|2025-05-|5|2025-06-03|2025-06-04|7|No|Yes|[8035ebe](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/commit/8035ebe204f62a62d174636a9994b925a64cf55f)|[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08V5E885SP/image.png)|이준용|완료|
+|PL1|랭킹 DB 서버 구축|2025-06-01|2025-06-07|5|2025-06-03|2025-06-04|7|No|Yes|[8035ebe](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/commit/8035ebe204f62a62d174636a9994b925a64cf55f)|[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08V5E885SP/image.png)|이준용|완료|
 |PH6|테스트 코드 제작 및 테스팅 진행|2025-05-26|2025-06-04|4|2025-05-26|2025-06-07|9|No|Yes| | |안지후|완료|
 |RL1|조교 피드백 확인 및 보완점 분석|2025-06-02|2025-06-08|3|2025-06-07|2025-06-08|2|No|Yes|||임정빈|완료|
 |RL2|보고서 자료 준비, 표 제작|2025-06-07|2025-06-08|3|2025-06-07|2025-06-08|2|No|Yes|||임정빈|완료|
