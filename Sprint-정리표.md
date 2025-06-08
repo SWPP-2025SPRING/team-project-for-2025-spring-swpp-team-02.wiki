@@ -84,10 +84,10 @@ Task ID
 |PH1|스테이지 선택 화면 코드|2025-05-31|2025-06-02|1|2025-06-02|2025-06-04|0.5|No|Yes|[cf17bf1](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/34/commits/cf17bf1da209a6a957909b58d8d6bb075704a5a5)| |안지후|완료|
 |PH2|랭킹 화면 코드|2025-05-31|2025-06-02|1|2025-06-02|2025-06-04|1|No|Yes|[cf17bf1](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/34/commits/cf17bf1da209a6a957909b58d8d6bb075704a5a5)| |안지후|완료|
 |PH3|로딩 화면 코드|2025-05-31|2025-06-02|1|2025-06-02|2025-06-04|1|No|Yes|[cf17bf1](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/34/commits/cf17bf1da209a6a957909b58d8d6bb075704a5a5)| |안지후|완료|
-|PH4|완주 시 코드|2025-05-31|2025-06-02|3|2025-05-|2025-05-|1|No|Yes|[cf17bf1](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/34/commits/cf17bf1da209a6a957909b58d8d6bb075704a5a5)| |안지후|완료|
-|AH4|경주 중 음악 구현|2025-05-|2025-05-|2|2025-05-|2025-05-|2|No|Yes| | |임정빈| |
-|AL1|효과음 구현|2025-05-|2025-05-|1|2025-05-|2025-05-|1|No|Yes| | |임정빈| |
-|AL2|짱구 보이스 제작|2025-05-|2025-05-|1|2025-05-|2025-05-|2|No|Yes| | |임정빈| |
+|PH4|완주 시 코드|2025-05-31|2025-06-02|3|2025-05-31|2025-06-02|1|No|Yes|[cf17bf1](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/pull/34/commits/cf17bf1da209a6a957909b58d8d6bb075704a5a5)| |안지후|완료|
+|AH4|경주 중 음악 구현|2025-05-26|2025-05-28|2|2025-06-07|2025-06-07|2|No|Yes| | |임정빈| |
+|AL1|효과음 구현|2025-05-26|2025-05-28|1|2025-06-07|2025-06-07|1|No|Yes| | |임정빈| |
+|AL2|짱구 보이스 제작|2025-05-26|2025-05-28|1|2025-05-26|2025-05-28|2|No|Yes| | |임정빈| |
 |PL1|랭킹 DB 서버 구축|2025-05-|2025-05-|5|2025-06-03|2025-06-04|7|No|Yes|[8035ebe](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-02/commit/8035ebe204f62a62d174636a9994b925a64cf55f)|[사진](https://2025springswppimo.slack.com/files/U08J7Q7CYNM/F08V5E885SP/image.png)|이준용|완료|
 |PH6|테스트 코드 제작 및 테스팅 진행|2025-05-26|2025-06-04|4|2025-05-26|2025-06-07|9|No|Yes| | |안지후|완료|
 |RL1|조교 피드백 확인 및 보완점 분석|2025-06-02|2025-06-08|3|2025-06-07|2025-06-08|2|No|Yes|||임정빈|완료|
